@@ -1,0 +1,662 @@
+{
+  "timestamp": "2025-10-24T15:08:40.547899",
+  "total_groups": 15,
+  "groups": [
+    {
+      "group_id": "558ae767-3c13-4a48-b69d-0aec26b1f84b",
+      "suggested_name": "init",
+      "items": [
+        {
+          "path": "backend\\ai\\__init__.py",
+          "name": "__init__.py",
+          "extension": ".py",
+          "size_bytes": 36,
+          "modified_date": "2025-10-24T14:59:59.421431",
+          "parent_folder": "backend\\ai",
+          "depth": 2,
+          "file_type": "file"
+        },
+        {
+          "path": "backend\\api\\__init__.py",
+          "name": "__init__.py",
+          "extension": ".py",
+          "size_bytes": 26,
+          "modified_date": "2025-10-24T15:00:04.267821",
+          "parent_folder": "backend\\api",
+          "depth": 2,
+          "file_type": "file"
+        },
+        {
+          "path": "backend\\core\\__init__.py",
+          "name": "__init__.py",
+          "extension": ".py",
+          "size_bytes": 28,
+          "modified_date": "2025-10-24T14:59:54.646146",
+          "parent_folder": "backend\\core",
+          "depth": 2,
+          "file_type": "file"
+        },
+        {
+          "path": "backend\\__init__.py",
+          "name": "__init__.py",
+          "extension": ".py",
+          "size_bytes": 31,
+          "modified_date": "2025-10-24T14:59:49.949330",
+          "parent_folder": "backend",
+          "depth": 1,
+          "file_type": "file"
+        },
+        {
+          "path": "frontend\\cli\\__init__.py",
+          "name": "__init__.py",
+          "extension": ".py",
+          "size_bytes": 24,
+          "modified_date": "2025-10-24T15:00:14.523198",
+          "parent_folder": "frontend\\cli",
+          "depth": 2,
+          "file_type": "file"
+        },
+        {
+          "path": "frontend\\__init__.py",
+          "name": "__init__.py",
+          "extension": ".py",
+          "size_bytes": 21,
+          "modified_date": "2025-10-24T15:00:09.391520",
+          "parent_folder": "frontend",
+          "depth": 1,
+          "file_type": "file"
+        },
+        {
+          "path": "shared\\__init__.py",
+          "name": "__init__.py",
+          "extension": ".py",
+          "size_bytes": 29,
+          "modified_date": "2025-10-24T15:00:19.437601",
+          "parent_folder": "shared",
+          "depth": 1,
+          "file_type": "file"
+        }
+      ],
+      "similarity_scores": [
+        {
+          "item1_path": "backend\\ai\\__init__.py",
+          "item2_path": "backend\\api\\__init__.py",
+          "similarity_score": 0.8579408785357155,
+          "similarity_type": "name",
+          "confidence": 0.47970936007892473
+        },
+        {
+          "item1_path": "backend\\ai\\__init__.py",
+          "item2_path": "backend\\core\\__init__.py",
+          "similarity_score": 0.859919848030755,
+          "similarity_type": "name",
+          "confidence": 0.47753996965923196
+        },
+        {
+          "item1_path": "backend\\ai\\__init__.py",
+          "item2_path": "backend\\__init__.py",
+          "similarity_score": 0.8626460266699467,
+          "similarity_type": "name",
+          "confidence": 0.4737855246564999
+        },
+        {
+          "item1_path": "backend\\ai\\__init__.py",
+          "item2_path": "frontend\\cli\\__init__.py",
+          "similarity_score": 0.7891428690083697,
+          "similarity_type": "name",
+          "confidence": 0.9059744874903289
+        },
+        {
+          "item1_path": "backend\\ai\\__init__.py",
+          "item2_path": "frontend\\__init__.py",
+          "similarity_score": 0.7856026785470398,
+          "similarity_type": "name",
+          "confidence": 0.8753155387528581
+        },
+        {
+          "item1_path": "backend\\ai\\__init__.py",
+          "item2_path": "shared\\__init__.py",
+          "similarity_score": 0.7941920437945238,
+          "similarity_type": "name",
+          "confidence": 0.949701623819902
+        },
+        {
+          "item1_path": "backend\\api\\__init__.py",
+          "item2_path": "backend\\core\\__init__.py",
+          "similarity_score": 0.8645445197692724,
+          "similarity_type": "name",
+          "confidence": 0.4706556676348872
+        },
+        {
+          "item1_path": "backend\\api\\__init__.py",
+          "item2_path": "backend\\__init__.py",
+          "similarity_score": 0.861764416709936,
+          "similarity_type": "name",
+          "confidence": 0.47509585379779273
+        },
+        {
+          "item1_path": "backend\\api\\__init__.py",
+          "item2_path": "frontend\\cli\\__init__.py",
+          "similarity_score": 0.7976649013811952,
+          "similarity_type": "name",
+          "confidence": 0.9797774527577304
+        },
+        {
+          "item1_path": "backend\\api\\__init__.py",
+          "item2_path": "frontend\\__init__.py",
+          "similarity_score": 0.7937862697405198,
+          "similarity_type": "name",
+          "confidence": 0.9461875174302612
+        },
+        {
+          "item1_path": "backend\\api\\__init__.py",
+          "item2_path": "shared\\__init__.py",
+          "similarity_score": 0.7969022522413463,
+          "similarity_type": "name",
+          "confidence": 0.9731727174648963
+        },
+        {
+          "item1_path": "backend\\core\\__init__.py",
+          "item2_path": "backend\\__init__.py",
+          "similarity_score": 0.8638262865692181,
+          "similarity_type": "name",
+          "confidence": 0.4718889288364695
+        },
+        {
+          "item1_path": "backend\\core\\__init__.py",
+          "item2_path": "frontend\\cli\\__init__.py",
+          "similarity_score": 0.795592308706691,
+          "similarity_type": "name",
+          "confidence": 0.9618282736795486
+        },
+        {
+          "item1_path": "backend\\core\\__init__.py",
+          "item2_path": "frontend\\__init__.py",
+          "similarity_score": 0.7917959873270395,
+          "similarity_type": "name",
+          "confidence": 0.928951166122468
+        },
+        {
+          "item1_path": "backend\\core\\__init__.py",
+          "item2_path": "shared\\__init__.py",
+          "similarity_score": 0.7990032465666808,
+          "similarity_type": "name",
+          "confidence": 0.9913678620543619
+        },
+        {
+          "item1_path": "backend\\__init__.py",
+          "item2_path": "frontend\\cli\\__init__.py",
+          "similarity_score": 0.7928771237954945,
+          "similarity_type": "name",
+          "confidence": 0.9383140825888655
+        },
+        {
+          "item1_path": "backend\\__init__.py",
+          "item2_path": "frontend\\__init__.py",
+          "similarity_score": 0.789188632372746,
+          "similarity_type": "name",
+          "confidence": 0.9063708098514529
+        },
+        {
+          "item1_path": "backend\\__init__.py",
+          "item2_path": "shared\\__init__.py",
+          "similarity_score": 0.7981378119121703,
+          "similarity_type": "name",
+          "confidence": 0.9838729780931477
+        },
+        {
+          "item1_path": "frontend\\cli\\__init__.py",
+          "item2_path": "frontend\\__init__.py",
+          "similarity_score": 0.8626952996905851,
+          "similarity_type": "name",
+          "confidence": 0.4737095979807079
+        },
+        {
+          "item1_path": "frontend\\cli\\__init__.py",
+          "item2_path": "shared\\__init__.py",
+          "similarity_score": 0.7946394890876678,
+          "similarity_type": "name",
+          "confidence": 0.9535766137265669
+        },
+        {
+          "item1_path": "frontend\\__init__.py",
+          "item2_path": "shared\\__init__.py",
+          "similarity_score": 0.790881007671708,
+          "similarity_type": "name",
+          "confidence": 0.9210272098678375
+        }
+      ],
+      "total_size_bytes": 195,
+      "confidence_score": 0.8163211380061248,
+      "merge_recommendation": "merge"
+    },
+    {
+      "group_id": "3df09e68-fb27-4f89-ad6f-1c58b90d41d5",
+      "suggested_name": "readme",
+      "items": [
+        {
+          "path": "frontend\\web\\README.md",
+          "name": "README.md",
+          "extension": ".md",
+          "size_bytes": 1115,
+          "modified_date": "2025-10-24T15:06:55.866510",
+          "parent_folder": "frontend\\web",
+          "depth": 2,
+          "file_type": "file"
+        },
+        {
+          "path": "README.md",
+          "name": "README.md",
+          "extension": ".md",
+          "size_bytes": 5696,
+          "modified_date": "2025-10-24T15:06:45.963876",
+          "parent_folder": ".",
+          "depth": 0,
+          "file_type": "file"
+        },
+        {
+          "path": "tests\\README.md",
+          "name": "README.md",
+          "extension": ".md",
+          "size_bytes": 1857,
+          "modified_date": "2025-10-24T15:07:07.539395",
+          "parent_folder": "tests",
+          "depth": 1,
+          "file_type": "file"
+        }
+      ],
+      "similarity_scores": [
+        {
+          "item1_path": "frontend\\web\\README.md",
+          "item2_path": "README.md",
+          "similarity_score": 0.7811488627126987,
+          "similarity_type": "name",
+          "confidence": 0.83674436218969
+        },
+        {
+          "item1_path": "frontend\\web\\README.md",
+          "item2_path": "tests\\README.md",
+          "similarity_score": 0.7932279467857533,
+          "similarity_type": "name",
+          "confidence": 0.9413522988068229
+        },
+        {
+          "item1_path": "README.md",
+          "item2_path": "tests\\README.md",
+          "similarity_score": 0.7870434944783097,
+          "similarity_type": "name",
+          "confidence": 0.8877933707394287
+        }
+      ],
+      "total_size_bytes": 8668,
+      "confidence_score": 0.7871401013255873,
+      "merge_recommendation": "group"
+    },
+    {
+      "group_id": "8135bef1-ffc1-417a-86ea-28f33aadb519",
+      "suggested_name": "main",
+      "items": [
+        {
+          "path": "backend\\api\\main.py",
+          "name": "main.py",
+          "extension": ".py",
+          "size_bytes": 11726,
+          "modified_date": "2025-10-24T15:04:39.742021",
+          "parent_folder": "backend\\api",
+          "depth": 2,
+          "file_type": "file"
+        },
+        {
+          "path": "frontend\\cli\\main.py",
+          "name": "main.py",
+          "extension": ".py",
+          "size_bytes": 13507,
+          "modified_date": "2025-10-24T15:05:40.233795",
+          "parent_folder": "frontend\\cli",
+          "depth": 2,
+          "file_type": "file"
+        },
+        {
+          "path": "main.py",
+          "name": "main.py",
+          "extension": ".py",
+          "size_bytes": 1364,
+          "modified_date": "2025-10-24T15:05:50.694443",
+          "parent_folder": ".",
+          "depth": 0,
+          "file_type": "file"
+        }
+      ],
+      "similarity_scores": [
+        {
+          "item1_path": "backend\\api\\main.py",
+          "item2_path": "frontend\\cli\\main.py",
+          "similarity_score": 0.7985134300142765,
+          "similarity_type": "name",
+          "confidence": 0.9871259262786007
+        },
+        {
+          "item1_path": "backend\\api\\main.py",
+          "item2_path": "main.py",
+          "similarity_score": 0.7770456778969359,
+          "similarity_type": "name",
+          "confidence": 0.8012097393209594
+        },
+        {
+          "item1_path": "frontend\\cli\\main.py",
+          "item2_path": "main.py",
+          "similarity_score": 0.775900339974023,
+          "similarity_type": "name",
+          "confidence": 0.791290821949356
+        }
+      ],
+      "total_size_bytes": 26597,
+      "confidence_score": 0.7838198159617451,
+      "merge_recommendation": "group"
+    },
+    {
+      "group_id": "a549384c-4e30-4af4-a8ba-9b3716750998",
+      "suggested_name": "merged_ai",
+      "items": [
+        {
+          "path": "backend\\ai",
+          "name": "ai",
+          "extension": "",
+          "size_bytes": 0,
+          "modified_date": "2025-10-24T15:07:29.209561",
+          "parent_folder": "backend",
+          "depth": 1,
+          "file_type": "directory"
+        },
+        {
+          "path": "backend\\api",
+          "name": "api",
+          "extension": "",
+          "size_bytes": 0,
+          "modified_date": "2025-10-24T15:04:39.664772",
+          "parent_folder": "backend",
+          "depth": 1,
+          "file_type": "directory"
+        },
+        {
+          "path": "backend\\core",
+          "name": "core",
+          "extension": "",
+          "size_bytes": 4096,
+          "modified_date": "2025-10-24T15:07:29.184650",
+          "parent_folder": "backend",
+          "depth": 1,
+          "file_type": "directory"
+        },
+        {
+          "path": "backend\\core\\scan_engine.py",
+          "name": "scan_engine.py",
+          "extension": ".py",
+          "size_bytes": 8293,
+          "modified_date": "2025-10-24T15:01:42.254409",
+          "parent_folder": "backend\\core",
+          "depth": 2,
+          "file_type": "file"
+        },
+        {
+          "path": "shared",
+          "name": "shared",
+          "extension": "",
+          "size_bytes": 0,
+          "modified_date": "2025-10-24T15:07:29.169579",
+          "parent_folder": ".",
+          "depth": 0,
+          "file_type": "directory"
+        },
+        {
+          "path": "test_scan.json",
+          "name": "test_scan.json",
+          "extension": ".json",
+          "size_bytes": 8478,
+          "modified_date": "2025-10-24T15:08:26.025512",
+          "parent_folder": ".",
+          "depth": 0,
+          "file_type": "file"
+        }
+      ],
+      "similarity_scores": [],
+      "total_size_bytes": 20867,
+      "confidence_score": 0.5,
+      "merge_recommendation": "keep_separate"
+    },
+    {
+      "group_id": "0652d225-5d5e-4ccd-8cf3-1d62ad69f3dc",
+      "suggested_name": "app_SDLC.md",
+      "items": [
+        {
+          "path": "app_SDLC.md",
+          "name": "app_SDLC.md",
+          "extension": ".md",
+          "size_bytes": 5502,
+          "modified_date": "2025-10-24T14:53:51.062539",
+          "parent_folder": ".",
+          "depth": 0,
+          "file_type": "file"
+        }
+      ],
+      "similarity_scores": [],
+      "total_size_bytes": 5502,
+      "confidence_score": 0.5,
+      "merge_recommendation": "keep_separate"
+    },
+    {
+      "group_id": "ae90b563-8586-4d3d-b04c-815bd80a219b",
+      "suggested_name": "backend",
+      "items": [
+        {
+          "path": "backend",
+          "name": "backend",
+          "extension": "",
+          "size_bytes": 0,
+          "modified_date": "2025-10-24T14:59:49.888308",
+          "parent_folder": ".",
+          "depth": 0,
+          "file_type": "directory"
+        }
+      ],
+      "similarity_scores": [],
+      "total_size_bytes": 0,
+      "confidence_score": 0.5,
+      "merge_recommendation": "keep_separate"
+    },
+    {
+      "group_id": "ab199f15-5447-4c60-893e-7e843018692e",
+      "suggested_name": "similarity.py",
+      "items": [
+        {
+          "path": "backend\\ai\\similarity.py",
+          "name": "similarity.py",
+          "extension": ".py",
+          "size_bytes": 13350,
+          "modified_date": "2025-10-24T15:02:43.871485",
+          "parent_folder": "backend\\ai",
+          "depth": 2,
+          "file_type": "file"
+        }
+      ],
+      "similarity_scores": [],
+      "total_size_bytes": 13350,
+      "confidence_score": 0.5,
+      "merge_recommendation": "keep_separate"
+    },
+    {
+      "group_id": "33beba06-3bd4-4ba7-8193-b72463250437",
+      "suggested_name": "cluster_manager.py",
+      "items": [
+        {
+          "path": "backend\\core\\cluster_manager.py",
+          "name": "cluster_manager.py",
+          "extension": ".py",
+          "size_bytes": 16018,
+          "modified_date": "2025-10-24T15:03:44.115374",
+          "parent_folder": "backend\\core",
+          "depth": 2,
+          "file_type": "file"
+        }
+      ],
+      "similarity_scores": [],
+      "total_size_bytes": 16018,
+      "confidence_score": 0.5,
+      "merge_recommendation": "keep_separate"
+    },
+    {
+      "group_id": "0f8d0cb6-2140-461c-8310-62abc70a57f9",
+      "suggested_name": "config.json",
+      "items": [
+        {
+          "path": "config.json",
+          "name": "config.json",
+          "extension": ".json",
+          "size_bytes": 854,
+          "modified_date": "2025-10-24T14:56:23.445219",
+          "parent_folder": ".",
+          "depth": 0,
+          "file_type": "file"
+        }
+      ],
+      "similarity_scores": [],
+      "total_size_bytes": 854,
+      "confidence_score": 0.5,
+      "merge_recommendation": "keep_separate"
+    },
+    {
+      "group_id": "7d4278dd-e692-43ff-9259-a7949ecd412f",
+      "suggested_name": "frontend",
+      "items": [
+        {
+          "path": "frontend",
+          "name": "frontend",
+          "extension": "",
+          "size_bytes": 0,
+          "modified_date": "2025-10-24T15:07:28.930131",
+          "parent_folder": ".",
+          "depth": 0,
+          "file_type": "directory"
+        }
+      ],
+      "similarity_scores": [],
+      "total_size_bytes": 0,
+      "confidence_score": 0.5,
+      "merge_recommendation": "keep_separate"
+    },
+    {
+      "group_id": "22d5bbec-0109-4835-86c0-6a7c2ca2401e",
+      "suggested_name": "cli",
+      "items": [
+        {
+          "path": "frontend\\cli",
+          "name": "cli",
+          "extension": "",
+          "size_bytes": 0,
+          "modified_date": "2025-10-24T15:07:28.940159",
+          "parent_folder": "frontend",
+          "depth": 1,
+          "file_type": "directory"
+        }
+      ],
+      "similarity_scores": [],
+      "total_size_bytes": 0,
+      "confidence_score": 0.5,
+      "merge_recommendation": "keep_separate"
+    },
+    {
+      "group_id": "718d104f-519f-444f-9130-17b00f717872",
+      "suggested_name": "web",
+      "items": [
+        {
+          "path": "frontend\\web",
+          "name": "web",
+          "extension": "",
+          "size_bytes": 0,
+          "modified_date": "2025-10-24T15:06:55.799374",
+          "parent_folder": "frontend",
+          "depth": 1,
+          "file_type": "directory"
+        }
+      ],
+      "similarity_scores": [],
+      "total_size_bytes": 0,
+      "confidence_score": 0.5,
+      "merge_recommendation": "keep_separate"
+    },
+    {
+      "group_id": "e8566ae1-14a9-4784-b3bb-784be07206fe",
+      "suggested_name": "requirements.txt",
+      "items": [
+        {
+          "path": "requirements.txt",
+          "name": "requirements.txt",
+          "extension": ".txt",
+          "size_bytes": 2335,
+          "modified_date": "2025-10-24T15:06:06.286719",
+          "parent_folder": ".",
+          "depth": 0,
+          "file_type": "file"
+        }
+      ],
+      "similarity_scores": [],
+      "total_size_bytes": 2335,
+      "confidence_score": 0.5,
+      "merge_recommendation": "keep_separate"
+    },
+    {
+      "group_id": "1134678f-fe95-4966-87de-b454ed03b19d",
+      "suggested_name": "models.py",
+      "items": [
+        {
+          "path": "shared\\models.py",
+          "name": "models.py",
+          "extension": ".py",
+          "size_bytes": 4917,
+          "modified_date": "2025-10-24T15:00:39.201091",
+          "parent_folder": "shared",
+          "depth": 1,
+          "file_type": "file"
+        }
+      ],
+      "similarity_scores": [],
+      "total_size_bytes": 4917,
+      "confidence_score": 0.5,
+      "merge_recommendation": "keep_separate"
+    },
+    {
+      "group_id": "34057bf5-f23a-4efd-adbe-84cff6afd60f",
+      "suggested_name": "tests",
+      "items": [
+        {
+          "path": "tests",
+          "name": "tests",
+          "extension": "",
+          "size_bytes": 0,
+          "modified_date": "2025-10-24T15:07:07.474182",
+          "parent_folder": ".",
+          "depth": 0,
+          "file_type": "directory"
+        }
+      ],
+      "similarity_scores": [],
+      "total_size_bytes": 0,
+      "confidence_score": 0.5,
+      "merge_recommendation": "keep_separate"
+    }
+  ],
+  "statistics": {
+    "total_items": 30,
+    "total_groups": 15,
+    "average_group_size": 2.0,
+    "max_group_size": 7,
+    "min_group_size": 1,
+    "average_confidence": 0.5591520703528972,
+    "recommendations": {
+      "merge": 1,
+      "group": 2,
+      "keep_separate": 12
+    },
+    "single_item_groups": 11
+  }
+}

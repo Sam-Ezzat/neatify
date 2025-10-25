@@ -1,0 +1,5 @@
+# Example config.json for Neatify (safe for GitHub)
+{
+  "openai_key": "sk-REPLACE_ME",
+  "other_config": "value"
+}

@@ -1,0 +1,19 @@
+# Ignore Python virtual environments
+venv/
+.env
+*.env
+__pycache__/
+*.pyc
+# Ignore node_modules for frontend
+frontend/web/node_modules/
+# Ignore build outputs
+frontend/web/dist/
+# Ignore OS files
+.DS_Store
+Thumbs.db
+# Ignore sensitive and local config files
+config.json
+requirements.txt
+.env
+.env.example
+*.env
